@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EStrip | Explore Incredible India</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="logo">EStrip</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="#traveler-hub">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Journey Through <span>Incredible India</span></h1>
+      <p id="typewriter"></p>
+      <a href="trip-planner.html" class="btn-primary">Start Planning</a>
+    </div>
+
+    <div class="hero-widgets">
+
+      <!-- LIVE WEATHER -->
+      <div class="widget" id="weather-widget">
+        <h3><i class="fa-solid fa-cloud-sun"></i> Weather</h3>
+        <p id="weather-data">Loading weather...</p>
+        <a href="weather.html" class="btn-secondary">Know More</a>
+      </div>
+
+      <!-- LIVE CURRENCY -->
+      <div class="widget" id="currency-widget">
+        <h3><i class="fa-solid fa-dollar-sign"></i> Currency</h3>
+        <p id="currency-data">Updating...</p>
+        <a href="currency.html" class="btn-secondary">Live Rates</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= AGENT BOOKING ================= -->
+  <section id="book-agent" class="agent-section">
+    <h2>Book a Verified Travel Agent</h2>
+    <p>Choose one of our trusted experts or filter based on your preferences.</p>
+    <div class="buttons">
+      <a href="#" class="btn-primary">Book Our Best Agent</a>
+      <a href="agent.html" class="btn-secondary">Filter Yourself</a>
+    </div>
+  </section>
+
+  <!-- ================= TRIP PLANNER ================= -->
+  <section id="plan" class="plan-section">
+    <h2>Design Your Dream Trip</h2>
+    <p>Customize your journey — select date, destination, and travel group. Let Estrip do the heavy lifting.</p>
+
+    <form class="trip-form">
+      <input type="date">
+      <input type="text" placeholder="State">
+      <input type="text" placeholder="Place / City">
+      <input type="number" placeholder="Days">
+      <input type="number" placeholder="People">
+      <button class="btn-primary">Plan My Trip</button>
+    </form>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services">
+    <h2>All-in-One Travel Services</h2>
+    <p>Everything you need — all in one place.</p>
+
+    <div class="services-grid">
+      <div class="service-card"><i class="fa-solid fa-hotel"></i><h3>Hotel Booking</h3></div>
+      <div class="service-card"><i class="fa-solid fa-taxi"></i><h3>Cab Booking</h3></div>
+      <div class="service-card"><i class="fa-solid fa-ticket"></i><h3>Place Ticket Booking</h3></div>
+      <div class="service-card"><i class="fa-solid fa-bus"></i><h3>Bus Booking</h3></div>
+      <div class="service-card"><i class="fa-solid fa-train"></i><h3>Train Booking</h3></div>
+    </div>
+  </section>
+
+  <!-- ================= EVENTS ================= -->
+  <section id="culture-events" class="culture-events">
+    <h2>Culture & Events</h2>
+    <p>Experience India Beyond Destinations</p>
+
+    <div class="events-carousel">
+      <div class="event-card">
+        <img src="https://source.unsplash.com/800x600/?india,festival">
+        <h3>Jaipur Kite Festival</h3>
+        <p>Sky full of colors.</p>
+      </div>
+
+      <div class="event-card">
+        <img src="https://source.unsplash.com/800x600/?india,temple">
+        <h3>Varanasi Ganga Aarti</h3>
+        <p>A divine riverside ritual.</p>
+      </div>
+
+      <div class="event-card">
+        <img src="https://source.unsplash.com/800x600/?india,goa">
+        <h3>Goa Carnival</h3>
+        <p>Music, color, and joy.</p>
+      </div>
+    </div>
+
+    <p class="coming-soon">🎉 Local Events & Cultural Experiences — Coming Soon</p>
+  </section>
+
+  <!-- ================= TRAVELER HUB ================= -->
+  <section id="traveler-hub" class="traveler-hub-section">
+    <h2>Traveler Hub</h2>
+    <p>Share your experiences!</p>
+
+    <div class="hub-grid">
+      <div class="hub-card">
+        <img src="https://source.unsplash.com/400x300/?tajmahal">
+        <div class="hub-info">
+          <h4>Ravi Sharma</h4>
+          <p>Taj Mahal at sunrise — unforgettable!</p>
+        </div>
+      </div>
+
+      <div class="hub-card">
+        <img src="https://source.unsplash.com/400x300/?goa,beach">
+        <div class="hub-info">
+          <h4>Emma Collins</h4>
+          <p>Goa nightlife is unmatched in winter.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hub-btn">
+      <a href="community.html" class="btn-primary">Post Your Experience</a>
+    </div>
+  </section>
+
+  <!-- ================= FLOATING BUTTONS ================= -->
+  <div class="floating-buttons">
+    <a id="translator-btn" class="fab"><i class="fa-solid fa-language"></i></a>
+    <div id="chatbot-btn" class="fab"><i class="fa-solid fa-robot"></i></div>
+    <a id="safety-btn" class="fab"><i class="fa-solid fa-shield-heart"></i></a>
+  </div>
+
+  <!-- ================= TRANSLATOR MODAL ================= -->
+  <div id="translator-modal" class="translator-modal hidden">
+    <div class="translator-window">
+      <div class="translator-header">
+        <h3><i class="fa-solid fa-language"></i> AI Translator</h3>
+        <span id="close-translator">&times;</span>
+      </div>
+
+      <textarea id="translate-input" placeholder="Type message..."></textarea>
+
+      <select id="language-select">
+        <option value="hi">Hindi 🇮🇳</option>
+        <option value="ta">Tamil 🇮🇳</option>
+        <option value="te">Telugu 🇮🇳</option>
+        <option value="pa">Punjabi 🇮🇳</option>
+        <option value="mr">Marathi 🇮🇳</option>
+        <option value="bn">Bengali 🇮🇳</option>
+        <option value="gu">Gujarati 🇮🇳</option>
+        <option value="kn">Kannada 🇮🇳</option>
+        <option value="ml">Malayalam 🇮🇳</option>
+        <option value="fr">French 🇫🇷</option>
+        <option value="es">Spanish 🇪🇸</option>
+      </select>
+
+      <div class="translator-controls">
+        <button id="mic-btn" class="fab small"><i class="fa-solid fa-microphone"></i></button>
+        <button id="translate-btn" class="btn-primary">Translate</button>
+        <button id="speak-btn" class="fab small"><i class="fa-solid fa-volume-high"></i></button>
+      </div>
+
+      <div id="translation-output" class="output-box">Translation appears here...</div>
+    </div>
+  </div>
+
+  <!-- ================= CHATBOT ================= -->
+  <div id="chatbot-box" class="chatbot-box hidden">
+    <div class="chat-header">
+      TravelKart AI Assistant (Beta)
+      <span id="close-chatbot" style="float:right; cursor:pointer; font-size:20px;">&times;</span>
+    </div>
+
+    <div class="chat-body">
+      <p><strong>Bot:</strong> Hey traveler! Need help planning?</p>
+    </div>
+  </div>
+
+  <!-- ================= SAFETY ================= -->
+  <div id="safety-overlay" class="hidden"></div>
+
+  <div id="safety-confirm" class="hidden">
+    <div class="drawer-handle"></div>
+    <h3>⚠️ Open Women Safety Layer?</h3>
+    <p>Your location will be checked securely.</p>
+    <div class="drawer-buttons">
+      <button id="safety-yes">Proceed</button>
+      <button id="safety-no">Cancel</button>
+    </div>
+    <small class="drawer-note">We never store your data.</small>
+  </div>
+
+  <div id="safety-modal" class="hidden">
+    <div class="safety-window">
+      <div class="safety-header">
+        <h3><i class="fa-solid fa-shield-heart"></i> Women Safety Layer</h3>
+        <span id="close-safety">&times;</span>
+      </div>
+
+      <p id="user-location">📍 Detecting location...</p>
+      <p id="safety-status">Checking safety score...</p>
+
+      <h4>Nearby Safe Zones</h4>
+      <ul id="safe-zones"></ul>
+
+      <h4>Local Female Guides</h4>
+      <ul id="local-guides"></ul>
+
+      <h4>AI Safety Tip</h4>
+      <p id="safety-tip"></p>
+
+      <button id="emergency-btn" class="danger">Emergency Call</button>
+      <button id="safety-details">View Safety Page</button>
+      <small id="update-time"></small>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="about" class="footer">
+    <p>© 2025 TravelKart | Designed by Group3 </p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

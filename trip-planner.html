@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelKart | AI Trip Planner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="trip-planner.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">TravelKart</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="planner-header">
+    <h1><i class="fa-solid fa-brain"></i> AI Trip Planner</h1>
+    <p>Your personalized journey, crafted intelligently.</p>
+  </header>
+
+  <!-- TRIP INPUT FORM -->
+  <section class="planner-input">
+    <form id="trip-form">
+      <input type="text" id="destination" placeholder="Destination (City, State)" required />
+      <input type="date" id="start-date" required />
+      <input type="date" id="end-date" required />
+      <input type="number" id="people" placeholder="No. of Travelers" min="1" required />
+      <select id="type">
+        <option value="leisure">Leisure</option>
+        <option value="adventure">Adventure</option>
+        <option value="cultural">Cultural</option>
+        <option value="family">Family</option>
+      </select>
+      <input type="range" id="budget" min="5000" max="100000" step="5000" value="25000" />
+      <span id="budget-value">Budget: ₹25000</span>
+      <button type="submit" class="btn-primary">Generate Smart Plan</button>
+    </form>
+  </section>
+
+  <!-- RESULTS SECTION -->
+  <section id="results" class="planner-results hidden">
+    <div class="loading" id="loading">
+      <div class="spinner"></div>
+      <p>Analyzing destinations... Fetching smart recommendations...</p>
+    </div>
+
+    <div id="plan-output" class="hidden">
+      <h2>Your Smart Travel Plan</h2>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-hotel"></i> Hotel Recommendation</h3>
+          <p id="hotel"></p>
+        </div>
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-map-location-dot"></i> Route & Attractions</h3>
+          <ul id="attractions"></ul>
+        </div>
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-money-bill-wave"></i> Estimated Cost</h3>
+          <p id="cost"></p>
+        </div>
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-cloud-sun"></i> Weather</h3>
+          <p id="weather"></p>
+        </div>
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-shield-heart"></i> Safety</h3>
+          <p id="safety"></p>
+        </div>
+        <div class="plan-card">
+          <h3><i class="fa-solid fa-lightbulb"></i> AI Tip</h3>
+          <p id="tip"></p>
+        </div>
+      </div>
+
+      <div class="planner-actions">
+        <button id="save-btn" class="btn-secondary"><i class="fa-solid fa-bookmark"></i> Save Plan</button>
+        <button id="download-btn" class="btn-primary"><i class="fa-solid fa-download"></i> Download PDF</button>
+        <button id="regen-btn" class="btn-secondary"><i class="fa-solid fa-rotate"></i> Regenerate</button>
+      </div>
+
+      <div id="map" class="map"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 TravelKart | Designed by Group3</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="trip-planner.js"></script>
+</body>
+</html>
