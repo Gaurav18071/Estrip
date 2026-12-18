@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelKart | Women Safety Layer</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="safety.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">TravelKart</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="safety-hero">
+    <div class="safety-hero-content">
+      <h1>Women Safety Layer</h1>
+      <p>Real-time safety, verified zones, and trusted guidance for every traveler.</p>
+      <button id="detect-btn" class="btn-primary">
+        <i class="fa-solid fa-location-crosshairs"></i> Check Safety Near Me
+      </button>
+    </div>
+  </header>
+
+  <!-- SAFETY DASHBOARD -->
+  <section id="dashboard" class="section safety-dashboard">
+    <h2>Safety Dashboard</h2>
+    <div class="dashboard-grid">
+      <div class="dash-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Current Location</h3>
+        <p id="location-text">Detecting...</p>
+      </div>
+      <div class="dash-card">
+        <i class="fa-solid fa-cloud-sun"></i>
+        <h3>Weather</h3>
+        <p id="weather-text">Fetching...</p>
+      </div>
+      <div class="dash-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>AI Safety Tip</h3>
+        <p id="safety-tip">---</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="section map-section">
+    <h2>Nearby Safe Zones</h2>
+    <div id="map"></div>
+    <p class="map-note">Safe zones include police stations, hospitals, and verified cafes.</p>
+  </section>
+
+  <!-- TRUSTED FEMALE GUIDES -->
+  <section class="section guides-section">
+    <h2>Verified Local Female Guides</h2>
+    <div class="guides-grid">
+      <div class="guide-card">
+        <img src="https://source.unsplash.com/400x400/?woman,guide" alt="guide">
+        <h3>Anjali Verma</h3>
+        <p>Jaipur, Rajasthan</p>
+        <span class="verified"><i class="fa-solid fa-circle-check"></i> Verified</span>
+      </div>
+      <div class="guide-card">
+        <img src="https://source.unsplash.com/400x400/?woman,travel" alt="guide">
+        <h3>Priya Nair</h3>
+        <p>Kerala, India</p>
+        <span class="verified"><i class="fa-solid fa-circle-check"></i> Verified</span>
+      </div>
+      <div class="guide-card">
+        <img src="https://source.unsplash.com/400x400/?woman,explorer" alt="guide">
+        <h3>Megha Sharma</h3>
+        <p>Delhi NCR</p>
+        <span class="verified"><i class="fa-solid fa-circle-check"></i> Verified</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY TIPS -->
+  <section class="section safety-tips">
+    <h2>Real-Time Safety Tips</h2>
+    <ul id="tips-list">
+      <li>🚶 Avoid isolated streets after 9 PM.</li>
+      <li>📱 Keep your phone charged above 30% while traveling.</li>
+      <li>🚕 Prefer verified cab services over random rides.</li>
+      <li>👭 Share your location with trusted contacts.</li>
+      <li>🌙 Choose bright, populated waiting areas.</li>
+    </ul>
+  </section>
+
+  <!-- EMERGENCY TOOLS -->
+  <section class="section emergency-section">
+    <h2>Emergency Tools</h2>
+    <div class="emergency-buttons">
+      <button id="sos-btn" class="btn-danger pulse-btn"><i class="fa-solid fa-bell"></i> SOS Alert</button>
+      <button id="share-btn" class="btn-secondary"><i class="fa-solid fa-location-arrow"></i> Share Location</button>
+      <button id="call-btn" class="btn-primary"><i class="fa-solid fa-phone"></i> Call Helpline</button>
+    </div>
+    <p id="emergency-status" class="status-text"></p>
+  </section>
+
+  <!-- COMMUNITY FEEDBACK -->
+  <section class="section feedback-section">
+    <h2>Community Safety Feedback</h2>
+    <form id="feedback-form" class="feedback-form">
+      <input type="text" id="feedback-location" placeholder="Enter area/location" required />
+      <textarea id="feedback-text" placeholder="Share your experience..." required></textarea>
+      <button class="btn-primary">Submit Feedback</button>
+    </form>
+    <div id="feedback-list"></div>
+  </section>
+
+    <!-- SAFETY INDEX SECTION -->
+<section class="section safety-index-section">
+  <h2>Live Safety Index</h2>
+  <p>AI-generated score based on local conditions and time of day.</p>
+  
+  <div class="safety-bar-container">
+    <div id="safety-bar"></div>
+  </div>
+  <p id="safety-score-text">Calculating safety score...</p>
+</section>
+  
+<!-- SOS ALERT OVERLAY -->
+  <div id="sos-overlay" class="sos-overlay hidden">
+    <div class="sos-flash">
+      <i class="fa-solid fa-bell"></i>
+      <h2>EMERGENCY ALERT TRIGGERED!</h2>
+      <p>Authorities have been notified. Stay where you are.</p>
+      <button id="stop-alert-btn" class="btn-secondary stop-btn">
+        <i class="fa-solid fa-circle-xmark"></i> Stop Alert
+      </button>
+    </div>
+  </div>
+  <audio id="sos-sound" src="https://assets.mixkit.co/active_storage/sfx/2203/2203-preview.mp3"></audio>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 TravelKart | Designed by Group3</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="safety.js"></script>
+</body>
+</html>

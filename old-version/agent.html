@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelKart | Book Verified Travel Agents</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="agent.css" />
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="logo">TravelKart</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="discover.html">Discover</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="agents.html" class="active">Agents</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ================= AI PROCESSING OVERLAY ================= -->
+  <div id="ai-overlay" class="ai-overlay hidden">
+    <div class="ai-overlay-content">
+      <i class="fa-solid fa-robot ai-icon"></i>
+      <h3>Analyzing Your Trip Preferences...</h3>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="agents-header">
+    <h1>Find & Book Trusted Travel Agents</h1>
+    <p>
+      Connect with verified professionals across India for personalized travel
+      experiences.
+    </p>
+  </header>
+
+  <!-- ================= FILTER SECTION ================= -->
+  <section class="filter-section">
+    <input type="text" id="search" placeholder="Search by city or name" />
+
+    <select id="expertise">
+      <option value="">All Expertise</option>
+      <option value="Cultural">Cultural</option>
+      <option value="Adventure">Adventure</option>
+      <option value="Luxury">Luxury</option>
+      <option value="Budget">Budget</option>
+      <option value="Family">Family</option>
+    </select>
+
+    <select id="language">
+      <option value="">All Languages</option>
+      <option value="English">English</option>
+      <option value="Hindi">Hindi</option>
+      <option value="French">French</option>
+      <option value="Spanish">Spanish</option>
+      <option value="German">German</option>
+    </select>
+
+    <label class="verified-toggle">
+      <input type="checkbox" id="verified-only" />
+      <span class="toggle-label">Verified Only</span>
+    </label>
+
+    <button id="apply-filters" class="btn-primary">Apply Filters</button>
+  </section>
+
+  <!-- ================= AGENTS GRID ================= -->
+  <section class="agents-grid" id="agents-list">
+    <!-- Agent 1 -->
+    <div class="agent-card">
+      <img
+        src="https://randomuser.me/api/portraits/men/45.jpg"
+        alt="Agent"
+      />
+      <h3>Rahul Verma</h3>
+      <p class="city">Delhi</p>
+      <p class="expertise">
+        <i class="fa-solid fa-mountain-sun"></i> Adventure
+      </p>
+      <p class="languages">
+        <i class="fa-solid fa-language"></i> English, Hindi
+      </p>
+      <div class="rating">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <button class="btn-secondary book-btn">View Profile</button>
+    </div>
+
+    <!-- Agent 2 -->
+    <div class="agent-card">
+      <img
+        src="https://randomuser.me/api/portraits/women/44.jpg"
+        alt="Agent"
+      />
+      <h3>Anjali Sharma</h3>
+      <p class="city">Jaipur</p>
+      <p class="expertise">
+        <i class="fa-solid fa-landmark"></i> Cultural
+      </p>
+      <p class="languages">
+        <i class="fa-solid fa-language"></i> English, French
+      </p>
+      <div class="rating">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i
+        ><i class="fa-solid fa-star-half-stroke"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <button class="btn-secondary book-btn">View Profile</button>
+    </div>
+
+    <!-- Agent 3 -->
+    <div class="agent-card">
+      <img
+        src="https://randomuser.me/api/portraits/men/55.jpg"
+        alt="Agent"
+      />
+      <h3>Rajesh Patel</h3>
+      <p class="city">Mumbai</p>
+      <p class="expertise">
+        <i class="fa-solid fa-umbrella-beach"></i> Luxury
+      </p>
+      <p class="languages">
+        <i class="fa-solid fa-language"></i> English, Spanish
+      </p>
+      <div class="rating">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <button class="btn-secondary book-btn">View Profile</button>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING MODAL ================= -->
+  <div id="booking-modal" class="booking-modal hidden">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <h2>Book Your Travel Agent</h2>
+
+      <form id="booking-form">
+        <input type="text" id="client-name" placeholder="Your Name" required />
+        <input
+          type="email"
+          id="client-email"
+          placeholder="Your Email"
+          required
+        />
+        <input type="date" id="trip-date" required />
+        <textarea id="client-notes" placeholder="Additional Notes"></textarea>
+        <button type="submit" class="btn-primary">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= AGENT PROFILE MODAL ================= -->
+  <div id="agent-profile-modal" class="agent-profile-modal hidden">
+    <div class="profile-content">
+      <span id="close-profile">&times;</span>
+      <div class="profile-header">
+        <img id="profile-photo" src="" alt="Agent" />
+        <div class="profile-info">
+          <h2 id="profile-name"></h2>
+          <p id="profile-city"></p>
+          <p id="profile-languages"></p>
+        </div>
+      </div>
+
+      <div class="profile-body">
+        <p>
+          <strong>Expertise:</strong> <span id="profile-expertise"></span>
+        </p>
+        <p>
+          <strong>Experience:</strong>
+          <span id="profile-experience"></span> years
+        </p>
+        <p>
+          <strong>Rating:</strong> <span id="profile-rating"></span>/5 ⭐
+        </p>
+        <p id="profile-bio"></p>
+
+        <!-- AI Rating Breakdown -->
+        <div class="rating-chart">
+          <h4><i class="fa-solid fa-chart-simple"></i> AI Evaluation</h4>
+          <div class="bar">
+            <span>⭐ Traveler Satisfaction</span>
+            <div class="bar-fill" id="satisfaction-bar"></div>
+          </div>
+          <div class="bar">
+            <span>⚡ Response Speed</span>
+            <div class="bar-fill" id="response-bar"></div>
+          </div>
+          <div class="bar">
+            <span>😊 Friendliness</span>
+            <div class="bar-fill" id="friendliness-bar"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-footer">
+        <button id="book-agent" class="btn-primary">Book Agent</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© 2025 TravelKart | Designed by Group3</p>
+  </footer>
+
+  <script src="agent.js"></script>
+</body>
+</html>
