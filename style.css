@@ -1,0 +1,441 @@
+/* ===========================
+   GLOBAL STYLING
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  z-index: 10000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00ffd5;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #00ffd5;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 120px 7% 0;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600")
+    center/cover no-repeat;
+  background-attachment: fixed;
+  z-index: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-content span {
+  color: #00ffd5;
+}
+
+.hero-content p {
+  margin: 15px 0 25px;
+  color: #ccc;
+}
+
+.btn-primary {
+  background: #00ffd5;
+  color: #000;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #00c9a3;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+}
+
+.hero-widgets {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.widget {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 18px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 213, 0.25);
+}
+
+/* ===========================
+   UNIVERSAL SECTION
+=========================== */
+section {
+  padding: 80px 7%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #00ffd5;
+  margin-bottom: 10px;
+}
+
+section p {
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   AGENT BOOKING
+=========================== */
+.agent-section .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===========================
+   TRIP FORM
+=========================== */
+.trip-form {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  max-width: 900px;
+  margin: auto;
+}
+
+.trip-form input,
+.trip-form button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 35px 25px;
+  border-radius: 16px;
+  width: 220px;
+  transition: 0.3s;
+  box-shadow: 0 0 15px rgba(0, 255, 213, 0.2);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 255, 213, 0.5);
+}
+
+.service-card i {
+  font-size: 2rem;
+  color: #00ffd5;
+}
+
+/* ===========================
+   CULTURE EVENTS
+=========================== */
+.culture-events {
+  background: #111;
+}
+
+.events-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+.event-card {
+  flex: 0 0 280px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 0 18px rgba(0, 255, 213, 0.25);
+  overflow: hidden;
+}
+
+.event-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+/* ===========================
+   TRAVELER HUB
+=========================== */
+.hub-grid {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hub-card {
+  width: 300px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.hub-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.hub-info {
+  padding: 15px;
+}
+
+/* ===========================
+   FLOATING BUTTONS
+=========================== */
+.floating-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 10000;
+}
+
+.fab {
+  width: 50px;
+  height: 50px;
+  background: #00ffd5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000;
+  font-size: 1.3rem;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 255, 213, 0.5);
+}
+
+/* ===========================
+   TRANSLATOR MODAL
+=========================== */
+.translator-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.translator-modal:not(.hidden) {
+  display: flex;
+}
+
+.translator-window {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 0 22px rgba(0, 255, 213, 0.35);
+}
+
+/* ===========================
+   CHATBOT BOX
+=========================== */
+.chatbot-box {
+  position: fixed;
+  bottom: 90px;
+  left: 20px;
+  width: 300px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 213, 0.35);
+  display: none;
+  z-index: 9999;
+}
+
+.chatbot-box:not(.hidden) {
+  display: block;
+}
+
+.chat-header {
+  background: #00ffd5;
+  color: #000;
+  padding: 10px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.chat-body {
+  padding: 15px;
+}
+
+/* ===========================
+   SAFETY SYSTEM
+=========================== */
+#safety-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  z-index: 9990;
+}
+
+#safety-overlay:not(.hidden) {
+  display: block;
+}
+
+#safety-confirm {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  transform: translateY(100%);
+  transition: 0.35s ease;
+  padding: 25px;
+  z-index: 9991;
+}
+
+#safety-confirm.show {
+  transform: translateY(0);
+}
+
+#safety-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9992;
+}
+
+#safety-modal:not(.hidden) {
+  display: flex;
+}
+
+.safety-window {
+  width: 90%;
+  max-width: 450px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 40px 0;
+  text-align: center;
+  color: #aaa;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-widgets {
+    flex-direction: row;
+  }
+}

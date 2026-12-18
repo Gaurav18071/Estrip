@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelKart | Discover Destinations</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="discover.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">TravelKart</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#" class="active">Discover</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="discover-hero">
+    <div class="discover-hero-content">
+      <h1>Discover Incredible India</h1>
+      <p>Find destinations tailored to weather, culture, safety, and your travel preferences.</p>
+
+      <div class="discover-btns">
+        <a href="#filters" class="btn-primary">Smart Filters</a>
+        <a href="#today-pick" class="btn-secondary">Today’s Top Pick</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1️⃣ TRENDING DESTINATIONS -->
+  <section class="section" id="trending">
+    <h2>Trending Destinations This Week</h2>
+    <p>Top places loved by travelers right now.</p>
+
+    <div class="dest-grid">
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?jaipur" />
+        <h3>Jaipur, Rajasthan</h3>
+        <p>🌞 26°C • Safe • Cultural Hotspot</p>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?goa" />
+        <h3>Goa</h3>
+        <p>🌤 29°C • Safe • Beaches & Parties</p>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?kerala,alleppey" />
+        <h3>Alleppey, Kerala</h3>
+        <p>⛅ 24°C • Very Safe • Backwaters</p>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?ladakh" />
+        <h3>Ladakh</h3>
+        <p>❄ 5°C • Moderate • Adventure</p>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?varanasi" />
+        <h3>Varanasi, UP</h3>
+        <p>🌤 22°C • Safe • Spiritual</p>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?darjeeling" />
+        <h3>Darjeeling</h3>
+        <p>☁ 14°C • Safe • Tea Gardens</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2️⃣ HIDDEN GEMS -->
+  <section class="section" id="hidden-gems">
+    <h2>Hidden Gems of India</h2>
+    <p>Explore underrated and lesser-known destinations.</p>
+
+    <div class="dest-grid">
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?spiti" />
+        <h3>Spiti Valley</h3>
+        <span class="tag-new">New</span>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?meghalaya" />
+        <h3>Dawki, Meghalaya</h3>
+        <span class="tag-new">Underrated</span>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?arunachal" />
+        <h3>Tawang</h3>
+        <span class="tag-new">New</span>
+      </div>
+
+      <div class="dest-card">
+        <img src="https://source.unsplash.com/400x300/?pondicherry" />
+        <h3>Pondicherry</h3>
+        <span class="tag-new">Calm & Quiet</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3️⃣ TODAY'S TOP PICK -->
+  <section class="section" id="today-pick">
+    <h2>Today’s Best Place to Visit</h2>
+    <p>AI-suggested based on weather, crowd, safety & local events.</p>
+
+    <div class="ai-pick-card">
+      <img src="https://source.unsplash.com/600x350/?udaipur" />
+      <div class="ai-info">
+        <h3>Udaipur, Rajasthan</h3>
+        <p>🌤 Perfect Weather • 🟢 Safe • 🎭 Cultural Festival Today</p>
+        <p class="ai-tip">✨ AI Suggestion: Best time to visit is 5PM — lake view sunset.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4️⃣ SMART FILTERS -->
+  <section class="section" id="filters">
+    <h2>Find Your Perfect Destination</h2>
+
+    <div class="filter-box">
+      <select id="filter-type">
+        <option value="">Trip Type</option>
+        <option value="adventure">Adventure</option>
+        <option value="cultural">Cultural</option>
+        <option value="beach">Beaches</option>
+        <option value="food">Food</option>
+        <option value="spiritual">Spiritual</option>
+      </select>
+
+      <select id="filter-style">
+        <option value="">Travel Style</option>
+        <option value="solo">Solo</option>
+        <option value="family">Family</option>
+        <option value="women">Women Solo</option>
+        <option value="friends">Friends</option>
+      </select>
+
+      <select id="filter-budget">
+        <option value="">Budget</option>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="premium">Premium</option>
+      </select>
+
+      <select id="filter-weather">
+        <option value="">Weather</option>
+        <option value="cold">Cold</option>
+        <option value="pleasant">Pleasant</option>
+        <option value="sunny">Sunny</option>
+        <option value="rainy">Rainy</option>
+      </select>
+
+      <button class="btn-primary" id="apply-filters">Apply Filters</button>
+    </div>
+
+    <div id="filtered-results" class="dest-grid">
+      <!-- JS Will Inject Filtered Cards -->
+    </div>
+  </section>
+
+  <!-- 5️⃣ CULTURAL EVENTS -->
+  <section class="section" id="discover-events">
+    <h2>Culture & Events</h2>
+    <p>Experience festivals, food fairs & rituals happening now.</p>
+
+    <div class="events-carousel">
+      <div class="event-card">
+        <img src="https://source.unsplash.com/400x300/?festival,india">
+        <h3>Jaipur Literature Festival</h3>
+        <p>📅 This Week • 🎭 Cultural Fiesta</p>
+      </div>
+
+      <div class="event-card">
+        <img src="https://source.unsplash.com/400x300/?holi,india">
+        <h3>Holi Celebration</h3>
+        <p>🌈 Biggest Festival of Colors</p>
+      </div>
+
+      <div class="event-card">
+        <img src="https://source.unsplash.com/400x300/?dance,india">
+        <h3>Odisha Dance Festival</h3>
+        <p>💃 Classical Dance Extravaganza</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 TravelKart | Designed by Group3</p>
+  </footer>
+
+  <script src="discover.js"></script>
+</body>
+
+</html>
