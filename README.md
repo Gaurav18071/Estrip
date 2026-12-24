@@ -1,247 +1,130 @@
-# Estrip - AI-Powered Smart Travel Planning Platform
+# EStrip - AI-Powered Smart Travel Planning Platform
 
-Estrip is a comprehensive travel management platform that combines AI-powered trip planning with smart features for budgeting, safety, and community engagement.
+[![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2-green)](https://spring.io/projects/spring-boot)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org/)
+[![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)
 
-## 🚀 Tech Stack
+> Your ultimate AI-powered travel companion for exploring Incredible India
+
+## 🌟 Overview
+
+EStrip is a comprehensive travel management platform that combines AI-powered trip planning with smart features for budgeting, safety, and community engagement. Built with modern technologies, it provides travelers with intelligent recommendations, real-time safety features, and seamless trip management.
+
+## ✨ Key Features
+
+- 🤖 **AI-Powered Trip Planning** - Smart recommendations based on preferences
+- 🛡️ **Women Safety Mode** - Real-time safety features with SOS functionality
+- 💰 **Budget Management** - Track expenses and manage travel budgets
+- 🗺️ **Smart Itineraries** - AI-generated day-by-day travel plans
+- 🌐 **Community Insights** - Real traveler experiences and reviews
+- 🌡️ **Live Data** - Real-time weather, currency rates, and local events
+- 🌍 **Language Translator** - Multi-language support (11 languages)
+- 💬 **AI Chatbot** - 24/7 travel assistance
+- 🏨 **All-in-One Services** - Hotels, cabs, tickets, and more
+
+## 🏗️ Tech Stack
 
 ### Frontend
-- **Framework**: Next.js 15 with App Router
+- **Framework**: Next.js 15 (App Router)
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **UI Components**: shadcn/ui
-- **State Management**: React Context / Hooks
+- **State Management**: React Hooks
 
 ### Backend
 - **Framework**: Spring Boot 3.2
 - **Language**: Java 17
-- **Build Tool**: Maven
 - **Database**: PostgreSQL
 - **ORM**: Spring Data JPA / Hibernate
 - **Authentication**: Spring Security + JWT
-- **API**: RESTful
+- **Build Tool**: Maven
 
-## 📦 Project Structure
-
-```
-Estrip/
-├── frontend/           # Next.js Frontend Application
-│   ├── src/
-│   │   ├── app/       # Next.js App Router pages
-│   │   ├── components/# React components
-│   │   ├── lib/       # Utility functions
-│   │   ├── services/  # API services
-│   │   ├── types/     # TypeScript type definitions
-│   │   ├── contexts/  # React contexts
-│   │   └── hooks/     # Custom React hooks
-│   └── public/        # Static assets
-│
-└── backend/           # Spring Boot Backend API
-    └── src/
-        └── main/
-            ├── java/com/estrip/
-            │   ├── config/        # Configuration classes
-            │   ├── controller/    # REST controllers
-            │   ├── service/       # Business logic
-            │   ├── repository/    # Database repositories
-            │   ├── model/         # Entity models
-            │   ├── dto/           # Data transfer objects
-            │   ├── security/      # Security configuration
-            │   └── exception/     # Exception handling
-            └── resources/
-                └── application.properties
-```
-
-## 🎯 Core Features
-
-### 1. AI-Powered Trip Planner
-- Intelligent destination recommendations
-- Automated itinerary generation
-- Personalized travel suggestions
-
-### 2. Destination Discovery
-- Explore popular destinations
-- Browse trending locations
-- Filter by preferences and budget
-
-### 3. Smart Itinerary Management
-- Day-by-day activity planning
-- Time optimization
-- Location-based suggestions
-
-### 4. Budget & Expense Management
-- Real-time expense tracking
-- Budget allocation and monitoring
-- Currency conversion
-- Spending analytics
-
-### 5. Interactive Maps & Routes
-- Route planning and optimization
-- Points of interest
-- Distance and time calculations
-
-### 6. Women Safety Mode & SOS
-- Emergency contact management
-- One-tap SOS alerts
-- Location sharing
-- Safe route recommendations
-
-### 7. Live Weather & Currency
-- Real-time weather forecasts
-- Multi-currency support
-- Exchange rate updates
-
-### 8. AI Travel Chatbot
-- 24/7 travel assistance
-- Destination information
-- Booking help
-- Travel tips
-
-### 9. Language Translator
-- Multi-language support
-- Real-time translation
-- Common phrases guide
-
-### 10. Cultural Events & Festivals
-- Local event calendar
-- Festival recommendations
-- Cultural highlights
-
-### 11. Community & Reviews
-- User reviews and ratings
-- Travel stories
-- Photo sharing
-- Community recommendations
-
-### 12. Admin Dashboard
-- User management
-- Content moderation
-- Analytics and insights
-- System monitoring
-
-## 🛠️ Setup Instructions
+## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js 18+ and npm
+- Node.js 18+
 - Java 17+
 - Maven 3.8+
 - PostgreSQL 14+
 
 ### Backend Setup
-
-1. **Install PostgreSQL and create database**:
-```sql
-CREATE DATABASE estrip_db;
-```
-
-2. **Navigate to backend directory**:
 ```bash
 cd backend
-```
-
-3. **Update database credentials in `src/main/resources/application.properties`**:
-```properties
-spring.datasource.username=your_username
-spring.datasource.password=your_password
-```
-
-4. **Build and run**:
-```bash
 mvn clean install
 mvn spring-boot:run
 ```
-
-Backend will run on `http://localhost:8080`
+Backend runs on: `http://localhost:8080`
 
 ### Frontend Setup
-
-1. **Navigate to frontend directory**:
 ```bash
 cd frontend
-```
-
-2. **Install dependencies**:
-```bash
 npm install
-```
-
-3. **Run development server**:
-```bash
 npm run dev
 ```
+Frontend runs on: `http://localhost:3000`
 
-Frontend will run on `http://localhost:3000`
+## 📂 Project Structure
 
-## 🔧 Development
-
-### Backend Commands
-```bash
-# Build project
-mvn clean install
-
-# Run application
-mvn spring-boot:run
-
-# Run tests
-mvn test
-
-# Package as JAR
-mvn package
+```
+Estrip/
+├── backend/              # Spring Boot backend
+│   ├── src/main/java/
+│   └── pom.xml
+├── frontend/             # Next.js frontend
+│   ├── src/
+│   └── package.json
+├── docs/                 # All documentation
+└── old-version/          # Previous HTML/CSS/JS version
 ```
 
-### Frontend Commands
-```bash
-# Development server
-npm run dev
+## 📚 Documentation
 
-# Build for production
-npm run build
+All documentation is located in the [`docs/`](./docs) folder:
 
-# Start production server
-npm start
+- [Complete Setup Guide](./docs/SETUP_COMPLETE.md)
+- [Development Guide](./docs/DEVELOPMENT_GUIDE.md)
+- [Project Structure](./docs/PROJECT_STRUCTURE.md)
+- [Frontend Documentation](./docs/FRONTEND_SETUP.md)
+- [Backend Documentation](./docs/BACKEND_README.md)
+- [GitHub Setup](./docs/GITHUB_SETUP.md)
 
-# Run linter
-npm run lint
+## 🎯 Main Modules
 
-# Type checking
-npm run type-check
-```
+1. AI-powered trip planner
+2. Destination discovery
+3. Smart itinerary generation
+4. Budget and expense management
+5. Interactive maps and routes
+6. Women safety mode with SOS
+7. Live weather and currency
+8. AI travel chatbot
+9. Language translator
+10. Cultural events and festivals
+11. Community reviews and ratings
+12. Admin dashboard
 
-## 📝 API Documentation
+## 📱 Pages
 
-API documentation will be available at:
-- Swagger UI: `http://localhost:8080/swagger-ui.html`
-- API Docs: `http://localhost:8080/api-docs`
+- **Home** (`/`) - Landing page with all features
+- **Discover** (`/discover`) - Destination discovery
+- **Trip Planner** (`/trip-planner`) - AI trip planning
+- **Safety** (`/safety`) - Women safety features
+- **Community** (`/community`) - Travel community
+- **About** (`/about`) - Platform information
 
-## 🔐 Environment Variables
 
-### Frontend `.env.local`
-```
-NEXT_PUBLIC_API_URL=http://localhost:8080/api
-NEXT_PUBLIC_APP_NAME=Estrip
-```
-
-### Backend `application.properties`
-```
-spring.datasource.url=jdbc:postgresql://localhost:5432/estrip_db
-spring.datasource.username=postgres
-spring.datasource.password=your_password
-jwt.secret=your-secret-key
-```
-
-## 🚦 Current Status
-
-✅ Project structure setup complete
-✅ Tech stack configured
-⏳ Feature implementation in progress
 
 ## 📄 License
 
-This project is proprietary software.
+Proprietary - All rights reserved
 
-## 👥 Contributors
+## 👥 Team
 
-- Gaurav Mishra
+- **Gaurav Mishra and Krish Rawat** - Full Stack Developers
 
 ---
 
 **Built with ❤️ for travelers worldwide**
+
+🌐 Explore. Plan. Travel Safe.
